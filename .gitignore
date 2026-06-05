@@ -1,0 +1,21 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+
+# ModelSim
+simulation/
+work/
+modelsim.ini
+transcript
+*.wlf
+
+# Backup
+*.bak
+
+# Quartus workspace
+*.qws
+
+# Temporary
+*.log
+*.tmp
